@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+.env
+
+# Large dataset — never commit
+India_runs_data_and_ai_challenge/candidates.jsonl
+
+# Local output
+submission.csv.tmp
+artifacts/**/*.csv
+artifacts/**/*.json
+artifacts/**/*.jsonl
+artifacts/**/*.npy
+!artifacts/**/.gitkeep
+artifacts/
+*.log
+.DS_Store
+Thumbs.db
